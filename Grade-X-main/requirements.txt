@@ -1,0 +1,11 @@
+streamlit
+pandas
+openpyxl
+plotly
+scikit-learn
+transformers
+torch
+fpdf2
+reportlab
+kaleido
+
